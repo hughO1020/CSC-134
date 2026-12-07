@@ -1,0 +1,27 @@
+M6HW1 - Project Prototype
+Name: Hugh
+
+Project: The Abandoned House
+
+AI Prompts Used:
+
+1. Help me build my CSC 134 M6HW1 Project Prototype using my previous M6BONUS1 text adventure.
+
+2. Make sure the game meets the Gold requirements, including at least three rooms, dialogue, item collection, an ending, and a lock-and-key situation.
+
+3. Use C++ concepts from class, including cout, cin, if statements, void functions, arrays, and room connections.
+
+4. Add a rusty key in the library that unlocks the basement door in the kitchen.
+
+5. Put a family photograph in the basement, and make finding it the winning ending.
+
+Project Planning:
+
+- The player starts in the Front Entrance.
+- The player explores five different rooms.
+- A sign in the Living Room explains the objective.
+- The rusty key is located in the Library.
+- The basement door is located in the Kitchen.
+- The player must find the key to enter the basement.
+- The family photograph is located in the Basement.
+- Finding the photograph completes the game.
