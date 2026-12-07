@@ -1,0 +1,63 @@
+Student: Hugh
+Course: CSC 134
+Project: M6HW1 – Project Prototype
+
+1. Game Concept
+
+My final project will be a text-based adventure game called The Abandoned House. The player enters an old abandoned house while searching for a missing family photograph. The player must explore different rooms, collect useful items, and solve a simple lock-and-key challenge to reach the basement.
+
+The goal of the game is to find the photograph and escape the house. I want the game to be simple to play but still give the player choices and a reason to explore.
+
+2. Current Progress
+
+I already have a working C++ prototype. The game currently includes five rooms:
+
+Front Entrance
+
+Living Room
+
+Kitchen
+
+Library
+
+Basement
+
+The player can move between rooms, inspect their surroundings, pick up items, and check their inventory.
+
+The main challenge is finding a rusty key in the library. The key unlocks the basement door in the kitchen. Once inside the basement, the player can collect the family photograph and complete the game.
+
+3. Programming Design
+
+I am using C++ concepts that we have covered in class. These include:
+
+cout to display the story and instructions.
+
+cin to collect player choices.
+
+if statements and switch statements to control decisions.
+
+while loops to keep the game running.
+
+Arrays to organize room connections and items.
+
+Boolean variables to track collected items.
+
+Void functions to separate different parts of the game.
+
+I am also using functions such as showRoom(), showInventory(), inspectRoom(), and movePlayer() to keep the program organized.
+
+4. Ideas for Improving the Game
+
+I would like to improve the game by adding more dialogue and making the rooms feel more interesting. I could add notes, clues, or messages that give the player more information about the history of the house.
+
+I could also add more items that the player needs to collect before reaching the ending. Another idea would be to include a few different endings depending on the player's decisions.
+
+5. Help Requested from AI
+
+I used AI assistance to review my existing C++ code and help me develop the project. I asked for help with organizing functions, improving the game's design, and making sure the program meets the assignment requirements.
+
+I also wanted suggestions for making the game more interactive without using programming concepts that we have not learned yet.
+
+6. Final Goal
+
+My goal is to finish a working text-based adventure game that meets the Gold requirements. I want the player to be able to explore the house, find items, unlock doors, and reach a clear ending. I also want the code to stay organized and understandable using the C++ programming skills we have learned in CSC 134.
